@@ -1,0 +1,4 @@
+.DS_Store
+__pycache__/
+# 生成物：发布线上版时用的片段，每次运行 build.py 都会重新生成
+线上版片段.html
